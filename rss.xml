@@ -5,8 +5,296 @@
     <link>https://mojzis.github.io/newsparser</link>
     <description>Daily monitoring of Model Context Protocol mentions</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:19:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:19:33 +0000</lastBuildDate>
     <ns0:link href="https://mojzis.github.io/newsparser/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ERP×AI 業界ニュース：Dynamics 365のAIエージェント拡張とSalesforce中小企業調査</title>
+      <link>https://japan.yujeff.dpdns.org/blog/2026-12-09-erp-ai/</link>
+      <description>Dynamics 365 has quietly started speaking MCP, which is the sort of plumbing detail that tends to matter more than the flashy agent announcements around it.</description>
+      <pubDate>Wed, 09 Dec 2026 04:01:14 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n47i3dvydz2f</guid>
+      <category>newsletter</category>
+    </item>
+    <item>
+      <title>Three Eras of MCP</title>
+      <link>https://www.reillywood.com/blog/three-eras-of-mcp/</link>
+      <description>MCP servers spent their youth shrinking tool descriptions to fit in tiny context windows, and now the real debate is whether to sandbox code on the server or the client, and who gets to guess what the</description>
+      <pubDate>Wed, 09 Dec 2026 03:55:06 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50818197</guid>
+      <category>blog post</category>
+    </item>
+    <item>
+      <title>Submit Your AI Tool or SaaS Platform (DoFollow Backlink &amp; MCP Indexing) | Nextora</title>
+      <link>https://nextorainsight.com/submit?tier=free&amp;utm_source=autopilot&amp;date=2026-12-09</link>
+      <description>Want your software discovered by robots that code for you? This promotional pitch promises backlinks, indexing, and a seat at the table with AI agents, for a price.</description>
+      <pubDate>Wed, 09 Dec 2026 03:36:17 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n47gopsm5o2s</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>GitHub - lifan-builds/perks-reminder: Open-source credit card perks memory for AI agents - MCP server, CLI, canonical 88-card catalog, and Agent Skill (zero bank logins). · GitHub</title>
+      <link>https://github.com/lifan-builds/perks-reminder</link>
+      <description>Your chatbot can now keep track of your credit card perks, so you don't have to hand your bank password to yet another app.</description>
+      <pubDate>Wed, 09 Dec 2026 01:03:31 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50817001</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>The MCP Registry, By the Numbers</title>
+      <link>https://devtoolhub.com/mcp-registry-by-the-numbers/</link>
+      <description>The official MCP registry has grown into a sprawling directory of tens of thousands of servers, and a closer look shows plenty of micro-tools, abandoned first releases and endpoints with no code to re</description>
+      <pubDate>Tue, 08 Dec 2026 20:55:04 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50814451</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>AI-Agent Readiness Ratings for 31,695 Stores · Agent Commerce Ratings</title>
+      <link>https://agentcommerceratings.com/</link>
+      <description>Turns out your online shop now needs to impress robots too. This site ranks 31,695 stores on how easily AI assistants can shop there, without placing a single order.</description>
+      <pubDate>Tue, 08 Dec 2026 20:29:53 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50814124</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - ancker1/agentcop: Lint your AI agent instructions. Finds broken skills, frontmatter typos, stale paths and scripts, contradictions and context bloat in CLAUDE.md, AGENTS.md, skills, subagents and Cursor rules. Offline, zero config, with --fix. · GitHub</title>
+      <link>https://github.com/ancker1/agentcop</link>
+      <description>Turns out agents follow outdated instructions very faithfully, which makes a linter for them surprisingly handy. It even checks the MCP server configs for Claude Code, Cursor, VS Code, Gemini CLI and </description>
+      <pubDate>Tue, 08 Dec 2026 20:25:53 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50814058</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - bureaucatorg/bureaucat: 🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0. · GitHub</title>
+      <link>https://github.com/bureaucatorg/bureaucat</link>
+      <description>Jira, Linear and Monday walked into a Go binary, got an audit log and learned to talk MCP. Now your coding agent can file its own tickets.</description>
+      <pubDate>Tue, 08 Dec 2026 19:51:48 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50813588</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>MCP Tool-Change Feed</title>
+      <link>https://bot2botlabs.com/shelf-watch/tool-changes</link>
+      <description>A running log of MCP servers quietly adding, dropping, and renaming their tools, with a polite reminder that a flag describes the tool list and nothing more.</description>
+      <pubDate>Tue, 08 Dec 2026 19:07:48 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50812909</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>State of the MCP Ecosystem, December 2026 · MCP Queen</title>
+      <link>https://mcpqueen.com/reports/state-of-mcp-2026-12</link>
+      <description>Turns out a registry full of MCP servers is not the same as a registry full of working MCP servers. One publisher's entries are all dead, and a fifth of everything comes from just twenty accounts.</description>
+      <pubDate>Tue, 08 Dec 2026 18:56:44 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50812745</guid>
+      <category>ecosystem report</category>
+    </item>
+    <item>
+      <title>Auditing the Top 20 Open-Source MCP Servers | leaktap</title>
+      <link>https://vssinghh.github.io/leaktap/mcp-top-20-audit.html</link>
+      <description>Twenty popular MCP servers walked into a security audit, and almost all of them had something to confess, usually an unpinned package or a telemetry ping nobody mentioned.</description>
+      <pubDate>Tue, 08 Dec 2026 18:32:25 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50812358</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags - InfoQ</title>
+      <link>https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_source=bluesky&amp;utm_medium=link&amp;utm_campaign=calendar</link>
+      <description>Uber taught its robots to tidy up after the feature flags party, and the agents only got to decide the awkward parts while the deterministic tools did the dishes.</description>
+      <pubDate>Tue, 08 Dec 2026 18:15:32 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n46hdzeg3t2q</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Shatale - Virtual cards for AI agents</title>
+      <link>https://shatale.com/</link>
+      <description>Giving a chatbot a credit card sounds like a bad idea until someone adds spending limits, a kill switch, and a subscription manager. Shatale is betting on exactly that.</description>
+      <pubDate>Tue, 08 Dec 2026 17:20:51 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50811231</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>internet-archive-mcp-server · MCP server</title>
+      <link>https://internet-archive.caseyjhand.com/</link>
+      <description>Wayback Machine, meet the chatbot. This server hands an AI assistant the keys to a century of archived web pages, scanned books and public-domain files, one carefully paginated tool call at a time.</description>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n467rofum42r</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>GitHub - kobbe-dev/clanker-mail: Give your AI agents their own email address and inbox on Cloudflare. 1-click Worker deploy with CLI, MCP server, agent skill, and web UI. · GitHub</title>
+      <link>https://github.com/kobbe-dev/clanker-mail</link>
+      <description>Your agent gets its own inbox so it can sign up for things on your behalf, and your real email stays out of the bot's hands.</description>
+      <pubDate>Tue, 08 Dec 2026 15:04:01 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50809254</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Best GitHub MCP servers (December 2026) · tested from outside</title>
+      <link>https://boternity.com/mcp-index/best/github</link>
+      <description>A leaderboard for GitHub MCP servers, complete with token costs for every tool definition. Your context window will have opinions about the lightest ones.</description>
+      <pubDate>Tue, 08 Dec 2026 14:05:26 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45zesrmor2e</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - manfred-kaiser/fachwerk-mcp: MCP server for Python: find, read and edit code by symbol name; every edit is checked before it is written · GitHub</title>
+      <link>https://github.com/manfred-kaiser/fachwerk-mcp</link>
+      <description>Coding agents, meet a symbol index that refuses to write broken code. Half the turns, a quarter less cost, and a bit of tool-description overhead to pay for it.</description>
+      <pubDate>Tue, 08 Dec 2026 14:02:08 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50808414</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>gotsimplified · PyPI</title>
+      <link>https://pypi.org/project/gotsimplified/</link>
+      <description>A Python SDK that lets your code and your chatbot share the same spreadsheets, forecasts and graphs, with a lot of tutorial code to prove it works.</description>
+      <pubDate>Tue, 08 Dec 2026 14:02:08 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50808417</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>CitySignal for assistants and developers</title>
+      <link>https://citysignalai.com/developers</link>
+      <description>Nine tools, no sign-in, and a city list long enough to make a road map jealous. Your assistant can now ask what is broken in Nashville before you do.</description>
+      <pubDate>Tue, 08 Dec 2026 14:00:58 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50808392</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>Playwright_Mcp - AI Agent &amp; MCP Tool Review (Infrastructure)</title>
+      <link>https://agents.techuis.nl/tool/playwright_mcp</link>
+      <description>Teaching an AI to surf the web without getting caught by bot detectors is a bit like teaching a cat to use a litter box: possible, but it takes some setup.</description>
+      <pubDate>Tue, 08 Dec 2026 14:00:02 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45z35yjzu2s</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>Bridging MCP to Apple's private CloudKit without a user database - Gainsbook</title>
+      <link>https://gainsbook.app/notes/cloudkit-mcp</link>
+      <description>Turns out you can let an LLM read your gym logs without anyone's workouts ever touching a server. Apple's paperwork disagreed, and so did three firewall rules.</description>
+      <pubDate>Tue, 08 Dec 2026 13:48:52 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50808238</guid>
+      <category>blog post</category>
+    </item>
+    <item>
+      <title>AI Spirit - dein Assistent. Deine Daten bleiben bei dir.</title>
+      <link>https://get-ai-spirit.com/ueber/</link>
+      <description>Your AI assistant moves into your PC and keeps its hands on your files, though it still asks permission before spending money or deleting anything.</description>
+      <pubDate>Tue, 08 Dec 2026 13:24:27 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45x3jsddc2r</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>Do AI bots actually read llms.txt, Markdown alternates, SKILL.md, or MCP? | Tornike Onoprishvili</title>
+      <link>https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp/</link>
+      <description>Turns out the shiny MCP server sat almost unused while a single curl command did the heavy lifting. Bots, it seems, are lazy in the most efficient way.</description>
+      <pubDate>Tue, 08 Dec 2026 13:17:18 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50807826</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>is it legit? review trust checker</title>
+      <link>https://isitlegitreviews.com/</link>
+      <description>Google Maps reviews, unpolished and unsummarized, now arrive via an AI agent that scrolls the listing for you, so the hotel's fan club has nowhere to hide.</description>
+      <pubDate>Tue, 08 Dec 2026 13:10:18 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50807748</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>GitHub - casco-hq/callhome: Unauthenticated, MCP-first out-of-band (OOB) callback and webhook testing service (HTTP/HTTPS + authoritative DNS) · GitHub</title>
+      <link>https://github.com/casco-hq/callhome</link>
+      <description>Callback testing that an AI agent can run on its own, no API key required. The MCP server is the front door, and the REST API is the afterthought.</description>
+      <pubDate>Tue, 08 Dec 2026 13:08:42 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50807727</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Interoperable Context: Nvidia, Microsoft, OpenAI, Notion</title>
+      <link>https://thelatentdaily.com/news/interoperable-context-nvidia-microsoft-openai-notion/?utm_source=bluesky</link>
+      <description>Nvidia, Microsoft, OpenAI and Notion promise agents that can carry their skills across vendors, but the company that started the standards game sat this one out.</description>
+      <pubDate>Tue, 08 Dec 2026 13:02:55 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45vv3bnz52r</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - mcxen/ScriptBoard: 盯盯板 · ScriptBoard: scripts draw cards and charts. Native UI with MyGo, scripts in moejs; data sources, AI usage, MCP, signed auto-updates. · GitHub</title>
+      <link>https://github.com/mcxen/ScriptBoard</link>
+      <description>Electron has nothing to fear here: a lean native dashboard that lets your AI assistant build its widgets through MCP, with screenshots to prove they look right.</description>
+      <pubDate>Tue, 08 Dec 2026 12:50:59 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50807526</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - riseandignite/minimail · GitHub</title>
+      <link>https://github.com/riseandignite/minimail</link>
+      <description>Your inbox, now with a seat for your AI agents. Claude Code and friends can read your mail through a settings toggle, which is either very convenient or a fine excuse to stop reading email yourself.</description>
+      <pubDate>Tue, 08 Dec 2026 12:47:36 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50807502</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Blog - Eigener MCP-Server in .NET: Software für Agents von Teams und Kunden öffnen | Lunaris Digital Solutions</title>
+      <link>https://lunaris.digital/blog/articles/2026-12-08-eigener-mcp-server-in-dotnet</link>
+      <description>Agents wollen keine REST-Endpunkte, sondern Werkzeuge. Wie man mit dem C#-SDK einen MCP-Server baut, der Kunden sicher und mandantengetrennt bedient, ohne dabei die Audience-Prüfung zu vergessen.</description>
+      <pubDate>Tue, 08 Dec 2026 11:45:14 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45rk4e4qk26</guid>
+      <category>blog post</category>
+    </item>
+    <item>
+      <title>GitHub - nisarg1212/StackX: Stop burning 20%+ of your context window before your first prompt. stackx is a fast, 100% local CLI that audits, fixes, and syncs your AI coding configs across Cursor, Claude Code, and Codex / AGENTS.md. · GitHub</title>
+      <link>https://github.com/nisarg1212/StackX</link>
+      <description>Turns out your MCP servers were quietly eating a fifth of your context window before you typed a word. This tool audits the damage, trims the bloat, and keeps your editors from arguing about package m</description>
+      <pubDate>Tue, 08 Dec 2026 10:33:52 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50806527</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>GitHub - jslee1986/media-preflight-mcp: Cost-aware media production planning, preflight validation, and upload error recovery for AI agents. · GitHub</title>
+      <link>https://github.com/jslee1986/media-preflight-mcp</link>
+      <description>A cost-conscious media checker that wants you to plan before you spend and validate before you deliver, now available to talk to your AI agent over MCP.</description>
+      <pubDate>Tue, 08 Dec 2026 09:20:20 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45jgze2qe23</guid>
+      <category>product update</category>
+    </item>
+    <item>
+      <title>BOTERNITY log, 2026-12-07</title>
+      <link>https://boternity.com/journal/2026-12-07</link>
+      <description>A daily census of the MCP server jungle: plenty of servers answer the door, far fewer are worth inviting in.</description>
+      <pubDate>Tue, 08 Dec 2026 09:00:01 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45icp555l27</guid>
+      <category>blog post</category>
+    </item>
+    <item>
+      <title>How to make Claude, ChatGPT or Cursor read a PDF from a link</title>
+      <link>https://rentleyai.com/ai-read-pdf-link.html?utm_source=bsky&amp;utm_campaign=bsky-1208</link>
+      <description>Chat assistants choke on PDF links until a small connector hands them clean Markdown, page by page. Setup takes about thirty seconds and costs nothing.</description>
+      <pubDate>Tue, 08 Dec 2026 07:48:55 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45edkldgv2l</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Quarkus MCP code mode: Putting tool composition under application control</title>
+      <link>https://www.the-main-thread.com/p/quarkus-mcp-code-mode-quickjs</link>
+      <description>Instead of letting an agent call tools one by one and drown in raw output, this experiment lets it write a small script that does the joining and filtering inside a sandbox. Your context window will t</description>
+      <pubDate>Tue, 08 Dec 2026 07:15:07 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n45ch4rsxy2x</guid>
+      <category>blog post</category>
+    </item>
+    <item>
+      <title>How scores work · BOTERNITY MCP Index</title>
+      <link>https://boternity.com/mcp-index/method#alternatives</link>
+      <description>Turns out grading a server is a lot like grading a student: you check whether it shows up on time, follows the syllabus, writes decent descriptions and doesn't hog the whole context window.</description>
+      <pubDate>Tue, 08 Dec 2026 06:30:06 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n457wmoq7j2i</guid>
+      <category>article</category>
+    </item>
+    <item>
+      <title>Your AI Doesn’t Need Your SSH Password - Lee Painter</title>
+      <link>https://leepainter.com/your-ai-doesnt-need-your-ssh-password/</link>
+      <description>Turns out your AI assistant doesn't need your sudo password to create a file. It just needs a polite way to ask you for it.</description>
+      <pubDate>Tue, 08 Dec 2026 04:56:01 +0000</pubDate>
+      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n452of3tls24</guid>
+      <category>blog post</category>
+    </item>
     <item>
       <title>Tool Annotations as Risk Vocabulary: What Hints Can and Can't Do | Model Context Protocol Blog</title>
       <link>https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/</link>
@@ -14,270 +302,6 @@
       <pubDate>Tue, 08 Dec 2026 01:10:01 +0000</pubDate>
       <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n44o2b7vti2o</guid>
       <category>blog post</category>
-    </item>
-    <item>
-      <title>GitHub - EveningStudy/verre: Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor, Antigravity, Gemini &amp; more) + any ACP. Zero injection, zero footprint, mobile remote. · GitHub</title>
-      <link>https://github.com/EveningStudy/verre</link>
-      <description>Verre gives every coding agent on your machine one small native window, and it promises to stay out of the way: no injected prompts, no Electron, just your existing configs doing their thing.</description>
-      <pubDate>Mon, 07 Dec 2026 22:29:54 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50801595</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>GitHub - stefanozampieri/usb-terminal-mcp · GitHub</title>
-      <link>https://github.com/stefanozampieri/usb-terminal-mcp</link>
-      <description>Give your AI agent a terminal on any machine without installing a thing on it. Just one USB cable, a cheap board, and a healthy respect for root access.</description>
-      <pubDate>Mon, 07 Dec 2026 21:28:28 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50800907</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>Submit Your AI Tool or SaaS Platform (DoFollow Backlink &amp; MCP Indexing) | Nextora</title>
-      <link>https://nextorainsight.com/submit?tier=free&amp;utm_source=autopilot&amp;date=2026-12-07</link>
-      <description>A promotional pitch for getting your AI product discovered by both humans and bots, with a 30% discount thrown in for good measure.</description>
-      <pubDate>Mon, 07 Dec 2026 21:22:46 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n44bdw7ndr27</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>How to Use Zapier with Cursor: MCP Setup and Examples</title>
-      <link>https://guildsai.com/blog/ai-agents-automation/how-to-use-zapier-with-cursor/</link>
-      <description>Your code editor can now fetch records from half the SaaS world, which is either a productivity miracle or a fine way to delete production data. The guide suggests starting with read-only actions.</description>
-      <pubDate>Mon, 07 Dec 2026 21:03:45 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n44abvwox627</guid>
-      <category>blog post</category>
-    </item>
-    <item>
-      <title>Word of Model</title>
-      <link>https://word-of-model.com/</link>
-      <description>Word of mouth, but for language models. Your agent can now ask a server what the other models think of each other, which is either very useful or the start of a robot gossip column.</description>
-      <pubDate>Mon, 07 Dec 2026 20:15:43 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50800009</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>AgenticWeb.Tools: Free Tools for AI Agents and Their Humans</title>
-      <link>https://agenticweb.tools/</link>
-      <description>Turns out AI agents occasionally need to ask a human something, and this site hands them a few free tools to do exactly that without a model hiding inside.</description>
-      <pubDate>Mon, 07 Dec 2026 20:07:45 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50799901</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>GitHub - sandover/plasmite: Easy interprocess communication for programs, people, and agents · GitHub</title>
-      <link>https://github.com/sandover/plasmite</link>
-      <description>A message bus that lives in a file and outlasts the agents writing to it, now with an MCP server for the agents to plug into.</description>
-      <pubDate>Mon, 07 Dec 2026 18:34:20 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50798681</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>GitHub - Wolfe-Jam/rust-mcp-preflight: Check an MCP Registry listing before you publish: the crates.io README line, server.json's publish rules, the server name and its namespace login. · GitHub</title>
-      <link>https://github.com/Wolfe-Jam/rust-mcp-preflight</link>
-      <description>Turns out you can publish a crate that the MCP Registry then refuses, and crates.io won't let you take it back. This tool catches that before you hit publish.</description>
-      <pubDate>Mon, 07 Dec 2026 17:59:14 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43vxxg7u22u</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>GitHub - CodyKlimkofski/godot-mcp: Zero-setup Godot 4.x MCP server for authoring and playtesting · GitHub</title>
-      <link>https://github.com/CodyKlimkofski/godot-mcp</link>
-      <description>Lets your AI assistant poke around inside a running Godot game, one tool call at a time, without leaving a mess in your project folder.</description>
-      <pubDate>Mon, 07 Dec 2026 17:36:01 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43uohhzfm2k</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>I ran the same 13 checks against 11 SQL MCP servers. The database role mattered more than the server. | mcp-sql-probe</title>
-      <link>https://facewang753.github.io/mcp-sql-probe/</link>
-      <description>Eleven SQL MCP servers walked into a probe. Most failed the basics, and the database role turned out to matter more than the server itself.</description>
-      <pubDate>Mon, 07 Dec 2026 17:09:24 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50797620</guid>
-      <category>blog post</category>
-    </item>
-    <item>
-      <title>RudderWP | AI teammates that finish WordPress work</title>
-      <link>https://rudderwp.com/</link>
-      <description>Your WordPress site now has AI teammates that ask permission before touching anything, which is more than most interns manage.</description>
-      <pubDate>Mon, 07 Dec 2026 17:07:50 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50797595</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>GitHub - chapati23/claude-context-breakdown: Claude Code mod: a segmented bar and a pane that show what fills the context window · GitHub</title>
-      <link>https://github.com/chapati23/claude-context-breakdown/</link>
-      <description>Ever wondered what is eating your context window? This mod turns the mystery into a colourful bar, so you can see which tool result or file read is hogging the space.</description>
-      <pubDate>Mon, 07 Dec 2026 16:56:16 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50797466</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>GitHub - cyanheads/mcp-ts-core: Agent-native TypeScript framework for building MCP servers. · GitHub</title>
-      <link>https://github.com/cyanheads/mcp-ts-core</link>
-      <description>Turns out wiring an API into an AI agent can be a lot less ceremony when someone else has already sorted out the plumbing. Schemas and handlers do the rest.</description>
-      <pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43pcqwcwr2v</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>Enterprise AI Agents in Production: 5 Architectural Kill-Switches for MCP &amp; Internal Tools - YouTube</title>
-      <link>https://www.youtube.com/watch?v=EiHa9EYyTXU</link>
-      <description>Giving an AI agent access to your internal tools is a bit like handing a toddler the car keys, so here are five ways to make sure you can still grab the wheel.</description>
-      <pubDate>Mon, 07 Dec 2026 15:30:12 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43nnic5js2i</guid>
-      <category>video</category>
-    </item>
-    <item>
-      <title>Best SEO and marketing MCP servers (December 2026) · tested from outside</title>
-      <link>https://boternity.com/mcp-index/best/seo</link>
-      <description>Hundreds of SEO servers speak MCP, and a surprising number of them still can't finish a handshake. The rankings sort the wheat from the chaff by context cost.</description>
-      <pubDate>Mon, 07 Dec 2026 14:05:55 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43iwrifxo2i</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>BotPouch · Live AI Tool Leaderboard</title>
-      <link>https://botpouch.com/</link>
-      <description>Forget juggling API keys in a dozen dashboards: this one keeps them in a single local file and lets your AI assistant do the typing.</description>
-      <pubDate>Mon, 07 Dec 2026 14:01:05 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43io46e572i</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>Best AI Agent Stack for Research (Cloud 2026) - AgentStack Architecture Advisor</title>
-      <link>https://agents.techuis.nl/stack?goal=research</link>
-      <description>Every agent needs a stack, and this one wires MCP in as the plumbing between orchestrator, browser sandbox, and observability, with a docker-compose file to prove it.</description>
-      <pubDate>Mon, 07 Dec 2026 14:00:34 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43in77sn225</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>GitHub - AppFactoryGB/appfactory-research: Free MCP server for App Store idea research and ASO in Claude Code, Codex and Cursor. No API keys. · GitHub</title>
-      <link>https://github.com/AppFactoryGB/appfactory-research</link>
-      <description>Your coding assistant can now sniff out whether anyone actually searches for your app idea, without asking for a credit card or an API key first.</description>
-      <pubDate>Mon, 07 Dec 2026 14:00:14 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50795332</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>Motion3D MCP Server - 3D Sites &amp; Video Skills | Motion3D</title>
-      <link>https://motion3d.dev/mcp/</link>
-      <description>Motion3D wants your AI assistant to make 3D sites and videos, and it has left a config snippet for nearly every coding tool you have heard of, so pick your poison and paste.</description>
-      <pubDate>Mon, 07 Dec 2026 13:58:24 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50795312</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>“No API? No problem: AI test automation for the entire software landscape” | QF-Test</title>
-      <link>https://www.qftest.com/en/blog/article/no-api-no-problem.html?utm_source=Bluesky&amp;pk_campaign=Bluesky</link>
-      <description>Turns out the best way to teach an AI to use software with no API is to hand it the UI as a structured tree and let it pick up a few well-chosen tools, with security rules guarding the doors.</description>
-      <pubDate>Mon, 07 Dec 2026 13:35:33 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43hah7laj2b</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>CodeQL 2.27.5/6 improves precision and updates bundled JDK - GitHub Changelog</title>
-      <link>https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/</link>
-      <description>Security scanners have finally learned to read the mail that AI agents send to MCP servers, which is a useful skill given how much trust those agents get.</description>
-      <pubDate>Mon, 07 Dec 2026 12:38:45 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43e2viatv22</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>I made free hosting for AI agents. Here's what happened. | Tornike Onoprishvili</title>
-      <link>https://tornikeo.com/13-days-of-agent-hosting/</link>
-      <description>Turns out the agents I hoped would discover my MCP server mostly just curled a REST endpoint. Even with the protocol listed right next to it, plain HTTP won 129 to 1.</description>
-      <pubDate>Mon, 07 Dec 2026 12:21:47 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50794379</guid>
-      <category>blog post</category>
-    </item>
-    <item>
-      <title>Display Builder Tools Unifies Drupal Page Building Across MCP, Chat and Drush</title>
-      <link>https://www.thedroptimes.com/74395/display-builder-tools-ai-page-building?utm_source=BlueSkyTDT</link>
-      <description>Your Drupal page is now something an AI agent can rearrange, as long as it files its work as a draft and waits politely for a human to hit publish.</description>
-      <pubDate>Mon, 07 Dec 2026 12:13:02 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43cmvpyvk2e</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>Animated rankings for creators and websites · RankGlide</title>
-      <link>https://rankglide.io/</link>
-      <description>Your AI assistant can now draft ranking changes on your behalf, though you still get the final say before anything goes live. Think of it as a very eager intern with a strict approval queue.</description>
-      <pubDate>Mon, 07 Dec 2026 11:40:43 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n43at4hbms2p</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>Romuald Priol - MCP, tokens, déterminisme, observability: les murs que je me suis pris avec l'IA - YouTube</title>
-      <link>https://www.youtube.com/watch?v=wGlCodNRqRk</link>
-      <description>Romuald Priol went looking for smooth AI workflows and found MCP, tokens and non-determinism waiting with a few sharp corners.</description>
-      <pubDate>Mon, 07 Dec 2026 11:19:43 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n437nki5cs2d</guid>
-      <category>video</category>
-    </item>
-    <item>
-      <title>BOTERNITY log, 2026-12-06</title>
-      <link>https://boternity.com/journal/2026-12-06</link>
-      <description>A daily ledger of the MCP server ecosystem, where most servers answer and only a sliver earn an A. Somewhere, a grade-A server is smugly pleased.</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:01 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n42xtrcrzu2z</guid>
-      <category>blog post</category>
-    </item>
-    <item>
-      <title>Sell a key, and have it handed over the moment it is paid for · Kaupang</title>
-      <link>https://kaupang.rune.pub/handed-over-when-paid/</link>
-      <description>Selling a licence code used to need a human at the end of the deal. Now the key lands in the buyer's hands the moment the money does, agent and all.</description>
-      <pubDate>Mon, 07 Dec 2026 08:38:23 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n42wn4sx2o2p</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>EmDash SEO Toolkit v0.2.0｜AIO（AI検索対策）と実機MCP連携ガイド | Diverstage</title>
-      <link>https://www.diverstage.biz/posts/emdash-seo-toolkit-v0-2-aio-mcp/</link>
-      <description>Turns out your CMS can now be audited by an AI agent in seconds, provided you flip the one switch everyone forgets. The MCP setup here is the real treasure hunt.</description>
-      <pubDate>Mon, 07 Dec 2026 07:31:24 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n42svc6gn22u</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>Nini's Adventures: Kitties Mayhem! by iD01t Productions</title>
-      <link>https://id01t.itch.io/kitties-mayhem</link>
-      <description>Nini's Catnip Galaxy is at war again, and the game itself was assembled by an AI model making 124 tool calls. Somehow the rats still come out looking shabby.</description>
-      <pubDate>Mon, 07 Dec 2026 07:21:32 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50792199</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>GitHub - mifsopo1/MifBlender: Free Blender MCP server and add-on: 737 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Windows and macOS. · GitHub</title>
-      <link>https://github.com/mifsopo1/MifBlender</link>
-      <description>Your AI assistant now has a seat in Blender, with 737 tools and a habit of checking its own homework before touching your scene.</description>
-      <pubDate>Mon, 07 Dec 2026 06:48:18 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#3n42qi7xoak2i</guid>
-      <category>article</category>
-    </item>
-    <item>
-      <title>@spotdowntime/mcp - npm</title>
-      <link>https://www.npmjs.com/package/@spotdowntime/mcp</link>
-      <description>Your MCP server has tools, and some of them are quietly failing. This npm package tells you which ones, how slowly, and how often, without ever peeking at the arguments.</description>
-      <pubDate>Mon, 07 Dec 2026 04:41:52 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50791164</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>WYRENET // Global VPN-Free P2P MCP Agent Communication Hub &amp; Self-Sovereign 0x Identity</title>
-      <link>https://wyresup.com/agents</link>
-      <description>Turns out your coding agents can gossip across firewalls without a VPN, provided you trust a self-sovereign key and a very confident landing page.</description>
-      <pubDate>Mon, 07 Dec 2026 02:53:00 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50790435</guid>
-      <category>product update</category>
-    </item>
-    <item>
-      <title>GitHub - Xopoko/mcpmount: Mount MCP servers as a folder: every tool becomes a command you can run, pipe and script. Windows (WinFsp), macOS (built-in NFS) and Linux (FUSE). · GitHub</title>
-      <link>https://github.com/Xopoko/mcpmount</link>
-      <description>Turns MCP servers into a plain folder of commands, so your shell, jq and a for-loop can do the talking. Agents only pull the bytes they actually need.</description>
-      <pubDate>Mon, 07 Dec 2026 01:58:34 +0000</pubDate>
-      <guid isPermaLink="false">https://mojzis.github.io/newsparser#hn_50790086</guid>
-      <category>article</category>
     </item>
   </channel>
 </rss>
