@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="/newsparser/rss.xml">
+    <title>MCP Monitor - December 21, 2026</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+            background: white;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .main-content {
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 20px;
+            min-height: calc(100vh - 60px);
+        }
+        
+        a { 
+            color: #0066cc; 
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        .main-content a:visited { 
+            color: #0066cc; 
+        }
+        a:hover {
+            color: #0052a3;
+            text-decoration: underline;
+        }
+        .header { 
+            font-size: 28px; 
+            margin-bottom: 8px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+        .tagline {
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 15px;
+        }
+        .article { 
+            margin-bottom: 36px; 
+            padding-bottom: 36px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .article:last-child {
+            border-bottom: none;
+        }
+        .article-title {
+            font-size: 17px;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .article-title a {
+            font-weight: 500;
+        }
+        .perex { 
+            margin: 10px 0 12px 0;
+            color: #444;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .meta { 
+            color: #888; 
+            font-size: 13px; 
+            line-height: 1.4;
+        }
+        .meta a {
+            color: #888;
+            font-weight: 500;
+        }
+        .meta a:hover {
+            color: #0066cc;
+        }
+        .archive { 
+            margin-top: 60px; 
+            padding-top: 36px; 
+            border-top: 2px solid #f0f0f0;
+        }
+        .archive h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #333;
+            letter-spacing: -0.2px;
+        }
+        .archive-link {
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+        .nav-link {
+            margin-top: 40px;
+            padding-top: 24px;
+            /* border-top: 1px solid #e0e0e0; */
+            color: #666;
+            font-size: 14px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin: 48px 0 24px 0;
+            color: #1a1a1a;
+            letter-spacing: -0.3px;
+        }
+        /* First h2 should have less top margin */
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        .no-articles {
+            color: #666;
+            font-style: italic;
+            margin: 24px 0;
+            font-size: 15px;
+        }
+        code {
+            background: #f8f8f8;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'SF Mono', 'Monaco', 'Consolas', 'Courier New', monospace;
+            font-size: 12px;
+            color: #666;
+        }
+        .content-type-badge {
+            display: inline-flex;
+            align-items: center;
+            margin-right: 6px;
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+        .content-type-badge:hover {
+            opacity: 1;
+        }
+        .content-icon {
+            vertical-align: middle;
+            color: #666;
+        }
+        
+        /* Navigation styles */
+        .navbar {
+            background-color: #2c3e50;
+            padding: 1rem 0;
+            margin-bottom: 0;
+        }
+        
+        .nav-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .nav-brand a {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: -0.3px;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 2rem;
+        }
+        
+        .nav-item {
+            margin: 0;
+        }
+        
+        .nav-link {
+            color: #bdc3c7;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+            font-size: 15px;
+        }
+        
+        .nav-link:hover {
+            background-color: #34495e;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-link.active {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        /* Responsive improvements */
+        @media (max-width: 600px) {
+            body {
+                margin: 20px auto;
+                padding: 0 16px;
+            }
+            .navbar {
+                margin-bottom: 20px;
+            }
+            .nav-container {
+                padding: 0 16px;
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-menu {
+                gap: 1rem;
+            }
+            .nav-link {
+                padding: 0.4rem 0.8rem;
+                font-size: 14px;
+            }
+            .header {
+                font-size: 24px;
+            }
+            .article {
+                margin-bottom: 28px;
+                padding-bottom: 28px;
+            }
+            h2 {
+                font-size: 18px;
+                margin: 36px 0 20px 0;
+            }
+        }
+        
+        /* Mermaid diagram styling */
+        .mermaid {
+            text-align: center;
+            margin: 30px 0;
+            background: #fafafa;
+            border: 1px solid #e1e8ed;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        /* ---- Refresh: type, cards, chips, dark mode ---- */
+        :root {
+            --bg: #f6f7f9; --card: #fff; --text: #1f2933; --muted: #6b7785;
+            --border: #e4e7eb; --accent: #2563eb; --nav: #111827; --chip: #eef2f7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0f1419; --card: #182028; --text: #e6e9ee; --muted: #8b97a5;
+                --border: #26313c; --accent: #6ea8fe; --nav: #0a0e12; --chip: #232d38;
+            }
+            code { background: var(--chip); color: var(--muted); }
+        }
+        body { background: var(--bg); color: var(--text); font-size: 16px; }
+        a, .main-content a:visited { color: var(--accent); }
+        a:hover { color: var(--accent); text-decoration: underline; }
+        .navbar { background: var(--nav); }
+        .nav-link { color: #aab4c0; }
+        .nav-link:hover { background: rgba(255,255,255,.08); }
+        .nav-link.active { background: var(--accent); color: #fff; }
+        .header { font-size: 32px; font-weight: 700; letter-spacing: -0.8px; margin-top: 12px; }
+        .header a { color: var(--text); }
+        .tagline { color: var(--muted); margin-bottom: 32px; }
+        h2 {
+            color: var(--muted); font-size: 13px; font-weight: 600; text-transform: uppercase;
+            letter-spacing: .08em; margin: 40px 0 14px 0;
+        }
+        .article {
+            background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+            padding: 18px 20px; margin-bottom: 14px;
+        }
+        .article:last-child { border-bottom: 1px solid var(--border); }
+        .article-title { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+        .article-title a { font-weight: 600; }
+        .perex { color: var(--text); opacity: .85; margin: 6px 0 12px 0; }
+        .meta { color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+        .meta a, .meta a:hover { color: var(--muted); }
+        .chip {
+            background: var(--chip); border-radius: 999px; padding: 1px 9px;
+            font-size: 12px; font-weight: 600; color: var(--muted);
+        }
+        .chip-hackernews { background: #ff660022; color: #e25500; }
+        .chip-bluesky { background: #1185fe22; color: #1185fe; }
+        .chip-score { font-weight: 500; }
+        .archive { border-top: 1px solid var(--border); }
+        .archive-link { padding: 2px 0; }
+        .no-articles { background: var(--card); border: 1px dashed var(--border); border-radius: 10px; padding: 24px; text-align: center; }
+        .nav-link { margin-top: 0; padding-top: .5rem; }
+        .main-content > .nav-link { margin-top: 32px; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script>
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'default',
+            themeVariables: {
+                primaryColor: '#3498db',
+                primaryTextColor: '#fff',
+                primaryBorderColor: '#2c3e50',
+                lineColor: '#34495e',
+                secondaryColor: '#ecf0f1',
+                tertiaryColor: '#f8f9fa'
+            }
+        });
+    </script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="/newsparser/index.html">MCP Monitor</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/newsparser/index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/newsparser/query/duckdb.html" class="nav-link">Query</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/newsparser/content_stats.html" class="nav-link">Stats</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/newsparser/about.html" class="nav-link">About</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="main-content">
+        
+<div class="header">
+    <a href="/newsparser/">MCP Monitor</a> - December 21, 2026
+</div>
+
+
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://github.com/kernel/kernel-mcp-server">GitHub - kernel/kernel-mcp-server: Open-source MCP server for secure, low-latency cloud-browser automation on Kernel. · GitHub</a>
+    </div>
+    <div class="perex">Your AI assistant can now drive a headless Chromium in the cloud, provided you hand it the right keys. Kernel&#39;s MCP server makes that bridge official.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">95% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://bsky.app/profile/polycracker.bsky.social/post/3n57p6qbyms23">polycracker.bsky.social</a></span>
+        <span>11:33 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="blog post">✍️</span> <a href="https://davemccollough.com/2026/12/21/building-a-python-mcp-client/">Building a Python MCP Client - Dave McCollough</a>
+    </div>
+    <div class="perex">Turns out a Python script can talk to a Rust server just fine, as long as both agree on the protocol. Who knew bilingual software could be this polite?</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">95% relevant</span>
+        <span>davemccollough.com</span>
+        <span>via <a href="https://bsky.app/profile/davemccollough.com/post/3n5757tohps2p">davemccollough.com</a></span>
+        <span>6:12 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://github.com/ShatteredSovereign/sovereign-mcp-auditor/blob/main/docs/audits/2026-12-21-30-server-scan/report.md">sovereign-mcp-auditor/docs/audits/2026-12-21-30-server-scan/report.md at main · ShatteredSovereign/sovereign-mcp-auditor · GitHub</a>
+    </div>
+    <div class="perex">Thirty MCP servers walked into a static scanner, and most came out holding shell access, file deletion rights and a pile of environment variables. Nobody was surprised, but now there&#39;s a spreadsheet.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">95% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50999435">TylerGTolbert</a></span>
+        <span>11:53 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://thenote.app/mcp">TheNote.app MCP server: connect your notes to Claude, ChatGPT, Cursor</a>
+    </div>
+    <div class="perex">Your notes finally get a seat at the chatbot table. Connect them via a single URL, and your AI assistant can rummage through your saved thoughts, though it has been politely banned from deleting anyth</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>thenote.app</span>
+        <span>via <a href="https://bsky.app/profile/thenote.app/post/3n57k6jpzyk2k">thenote.app</a></span>
+        <span>10:04 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://agentsignalhub.com/servers/tokportal/">TokPortal MCP server | Agent Signal</a>
+    </div>
+    <div class="perex">Give your chatbot the keys to a social media manager&#39;s inbox, and maybe check the scopes first. Hosted MCP server for TikTok and Instagram, complete with OAuth and a credit meter ticking in the backgr</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>agentsignalhub.com</span>
+        <span>via <a href="https://bsky.app/profile/agentsignalhub.com/post/3n576jm7yzt2l">agentsignalhub.com</a></span>
+        <span>6:35 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://agentsignalhub.com/servers/page2sheet-mcp/">Page2Sheet MCP | Agent Signal</a>
+    </div>
+    <div class="perex">A tool that lets your AI assistant turn web pages into spreadsheets, with a free peek and a $19 key for the full table.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>agentsignalhub.com</span>
+        <span>via <a href="https://bsky.app/profile/agentsignalhub.com/post/3n576jlynyy2i">agentsignalhub.com</a></span>
+        <span>6:35 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://nasa-power.caseyjhand.com/">nasa-power-mcp-server · MCP server</a>
+    </div>
+    <div class="perex">NASA&#39;s weather archive, now wrapped in tool calls so a model can ask for climatology without anyone wading through hourly CSVs.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>nasa-power.caseyjhand.com</span>
+        <span>via <a href="https://bsky.app/profile/cyanheads.bsky.social/post/3n56vtnd4ek2k">cyanheads.bsky.social</a></span>
+        <span>4:00 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://anypush.app/ai-agent-approvals?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=auto1221-2">Human in the loop on your phone: approve AI agent actions · anypush</a>
+    </div>
+    <div class="perex">Your AI agent now has a way to tap you on the shoulder. Connect it over MCP, approve it on your phone, and let it ask before it goes rogue.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>anypush.app</span>
+        <span>via <a href="https://bsky.app/profile/anypush.bsky.social/post/3n56pgcoy3j2f">anypush.bsky.social</a></span>
+        <span>2:05 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://poros-mcp.vercel.app/">Poros - Open-source Job Search Engine for AI Agents</a>
+    </div>
+    <div class="perex">Job hunting, now outsourced to your chatbot. One MCP server quietly merges duplicates across boards so your AI assistant can do the scrolling for you.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>poros-mcp.vercel.app</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50994446">zhyd1997_</a></span>
+        <span>6:19 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://github.com/Hardalion/nexus-mcp">GitHub - Hardalion/nexus-mcp: Shadow and Live Mode wrapper for stdio MCP servers · GitHub</a>
+    </div>
+    <div class="perex">A bouncer for your MCP tool calls: it reads every request, keeps a signed receipt of what happened, and politely makes a human approve the risky ones before anything reaches the database.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">90% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50991733">achardalias20</a></span>
+        <span>3:13 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://mcp.thetempleofdoom.com/">Temple Hub: point your agent here and it gets every Temple site</a>
+    </div>
+    <div class="perex">One link, 815 tools, and an agent that introduces itself. The Temple Hub wants your AI to feel like a digital deity, and the setup takes about three steps.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">85% relevant</span>
+        <span>mcp.thetempleofdoom.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50991322">drjonesxxx</a></span>
+        <span>2:45 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://boternity.com/mcp-index/best/ecommerce">Best E-commerce MCP servers (December 2026) · tested from outside</a>
+    </div>
+    <div class="perex">A leaderboard of e-commerce MCP servers, graded on how well they actually behave, with a surprising amount of attention paid to how much context their tool lists eat.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>boternity.com</span>
+        <span>via <a href="https://bsky.app/profile/boternity.bsky.social/post/3n572vldhg62t">boternity.bsky.social</a></span>
+        <span>5:30 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://wordpress.org/plugins/ventocalendar/">VentoCalendar - WordPress plugin | WordPress.org</a>
+    </div>
+    <div class="perex">Your event calendar can now chat with your AI assistant, provided you remember to log in first. Drafts only, so the robots can&#39;t publish your bake sale by accident.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>wordpress.org</span>
+        <span>via <a href="https://bsky.app/profile/albertogato.bsky.social/post/3n56qixxlak2n">albertogato.bsky.social</a></span>
+        <span>2:24 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://github.com/JoasASantos/artex-arsenal-kit">GitHub - JoasASantos/artex-arsenal-kit: Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux. · GitHub</a>
+    </div>
+    <div class="perex">Turns out a pentest toolkit can have a whole drawer of MCP plugs, and this one comes with the ones that bridge to reverse-engineering and C2 frameworks.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://bsky.app/profile/hasamba72.bsky.social/post/3n56oggpsm32p">hasamba72.bsky.social</a></span>
+        <span>1:47 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://github.com/LynnColeArt/stickman">GitHub - LynnColeArt/stickman: Lightweight, open-source 3D modeling and animation studio. Draw with branches, animate with keyframes, collaborate with AI agents, and export to Blender. · GitHub</a>
+    </div>
+    <div class="perex">A stick figure editor that now lets your AI assistant pick up a pencil too, with live shared documents and undo-able agent edits.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://bsky.app/profile/priestessofdada.bsky.social/post/3n56isg5u2s2l">priestessofdada.bsky.social</a></span>
+        <span>12:06 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://ecommercefastlane.com/find-vet-expired-domains-chatgpt-claude-mcp/">How To Find And Vet Expired Domains With ChatGPT And Claude Using MCP | Ecommerce Fastlane</a>
+    </div>
+    <div class="perex">Turns out your AI chatbot can go domain hunting too, as long as you keep a human in charge of the final purchase.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>ecommercefastlane.com</span>
+        <span>via <a href="https://bsky.app/profile/karma-domains.bsky.social/post/3n55xut5efk2h">karma-domains.bsky.social</a></span>
+        <span>7:03 AM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://ledger.coherentanalytics.io/tracker/">AI &amp; MCP Vulnerability Tracker | SI Threat Ledger</a>
+    </div>
+    <div class="perex">A tidy graveyard of AI tooling bugs, sorted by how badly they bite, with fixes attached. Think of it as a daily dose of things that could go wrong.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>ledger.coherentanalytics.io</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50994809">sithreatledger</a></span>
+        <span>6:44 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://ivory.veegres.com/">Ivory - Open-source GUI &amp; MCP server for PostgreSQL, Patroni, etcd, Redis, ClickHouse, MongoDB, ZooKeeper</a>
+    </div>
+    <div class="perex">One Docker command and your cluster admin tools are running in the browser, with an MCP server thrown in for the AI assistants who want to poke at your databases too.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">80% relevant</span>
+        <span>ivory.veegres.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50989707">aelsergeev</a></span>
+        <span>12:33 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=c4-bsky-launch-b1">Gemini Helium Remote MCP: 121-Platform Data Benchmarks</a>
+    </div>
+    <div class="perex">Turns out the cheapest way to let a model browse 121 platforms is to keep its tool catalog tiny and let the gateway do the heavy lifting, at least according to a very enthusiastic price sheet.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">72% relevant</span>
+        <span>everyinfra.com</span>
+        <span>via <a href="https://bsky.app/profile/everyinfra.com/post/3n55ohrubbm2x">everyinfra.com</a></span>
+        <span>4:15 AM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://boternity.com/journal/2026-12-20">BOTERNITY log, 2026-12-20</a>
+    </div>
+    <div class="perex">Plenty of MCP servers answer hello, far fewer get asked anything. This log tracks how many assistants actually make it to a tool call, and the answer is a humbling one.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">70% relevant</span>
+        <span>boternity.com</span>
+        <span>via <a href="https://bsky.app/profile/boternity.bsky.social/post/3n566eoohwq2i">boternity.bsky.social</a></span>
+        <span>9:00 AM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://harkstar.com/">Harkstar - event analytics and push automation</a>
+    </div>
+    <div class="perex">Your analytics dashboard now talks back, and it&#39;s polite enough to ask before sending anything to your users.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">70% relevant</span>
+        <span>harkstar.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50991420">rabbihossain</a></span>
+        <span>2:51 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="blog post">✍️</span> <a href="https://elguerre.com/2026/12/21/parameter-and-header-are-not-alternatives/">The parameter and the header are not alternatives - Juanlu, ElGuerre</a>
+    </div>
+    <div class="perex">A courier&#39;s slip says more than a badge ever could, especially when the one asking is an AI agent with no browser locale to lean on.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">62% relevant</span>
+        <span>elguerre.com</span>
+        <span>via <a href="https://bsky.app/profile/juanluelguerre.bsky.social/post/3n57jmskvjs2k">juanluelguerre.bsky.social</a></span>
+        <span>9:54 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://www.vmexam.com/blog/claude-developer-skills-building-apps-and-agents">Claude Developer Skills: Apps and Agents | VMExam</a>
+    </div>
+    <div class="perex">Building on Claude is mostly the boring plumbing around the model call, and this guide itemises exactly which plumbing an exam thinks you should know.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">60% relevant</span>
+        <span>www.vmexam.com</span>
+        <span>via <a href="https://bsky.app/profile/vmexam.bsky.social/post/3n55sobsqqs2r">vmexam.bsky.social</a></span>
+        <span>5:30 AM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://github.com/OrdalieTech/orb">GitHub - OrdalieTech/orb: A fully decentralized agent that can replicate itself to other machines. It brings its memory, API keys and MCP connections with it. · GitHub</a>
+    </div>
+    <div class="perex">An agent that clones itself onto your laptop, server and phone, bringing its MCP connections along for the ride. Nobody&#39;s in charge, which is either elegant or alarming.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">60% relevant</span>
+        <span>github.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50995050">netapy</a></span>
+        <span>7:00 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="article">📄</span> <a href="https://www.phoronix.com/news/Darktable-5.8-Released">Darktable 5.8 Released With Wayland Wide Gamut &amp; HDR Support, MCP Server - Phoronix</a>
+    </div>
+    <div class="perex">Your RAW editor now speaks Wayland HDR and, somewhat unexpectedly, AI. Darktable 5.8 adds an MCP server so language models can get their hands on your photo edits.</div>
+    <div class="meta">
+        <span class="chip chip-hackernews">Hacker News</span>
+        <span class="chip chip-score" title="Relevance score">60% relevant</span>
+        <span>www.phoronix.com</span>
+        <span>via <a href="https://news.ycombinator.com/item?id=50990807">xiaoyu2006</a></span>
+        <span>2:08 PM</span>
+    </div>
+</article>
+    
+    <article class="article">
+    <div class="article-title">
+        <span title="product update">🚀</span> <a href="https://klintworthbowthorpe.xyz/">Bowthorpe Klintworth - AI Agent Readiness, Zero-Dep MCP Servers &amp; Compliance Engineering</a>
+    </div>
+    <div class="perex">A tidy little menu of fixes for crawlers that can&#39;t read JavaScript, broken n8n flows, and email records that refuse to cooperate, all at a flat price with a demo to watch first.</div>
+    <div class="meta">
+        <span class="chip chip-bluesky">Bluesky</span>
+        <span class="chip chip-score" title="Relevance score">35% relevant</span>
+        <span>klintworthbowthorpe.xyz</span>
+        <span>via <a href="https://bsky.app/profile/klintworth02.bsky.social/post/3n55pfwjvoh2n">klintworth02.bsky.social</a></span>
+        <span>4:32 AM</span>
+    </div>
+</article>
+    
+
+
+<div class="nav-link">
+    <a href="/newsparser/">← Back to latest</a>
+</div>
+
+    </div>
+</body>
+</html>
